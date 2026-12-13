@@ -1,0 +1,12 @@
+# KiCad
+*-backups/
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.000
+fp-info-cache
+*.lck
+~*.lck
+
+# Leftover temp files from an interrupted export
+*.tmp
