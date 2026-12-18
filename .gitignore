@@ -10,3 +10,6 @@ fp-info-cache
 
 # Leftover temp files from an interrupted export
 *.tmp
+
+# FreeCAD
+*.FCBak
