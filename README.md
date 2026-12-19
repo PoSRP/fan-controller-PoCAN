@@ -5,6 +5,10 @@
 Fan controller for 5x 12V PWM fans with tach feedback.
 Connects to the PoCAN bus for remote control, or allows local control via encoders.
 
+## Firmware
+
+Only generated the CubeMX project so far, as a reference for the electronics on the back board.
+
 ## Electronics
 
 Two-board stack to keep the front panel minimal: front board carries only
