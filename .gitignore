@@ -7,6 +7,7 @@ _autosave-*
 fp-info-cache
 *.lck
 ~*.lck
+.history
 
 # Leftover temp files from an interrupted export
 *.tmp
