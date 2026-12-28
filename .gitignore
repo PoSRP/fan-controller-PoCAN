@@ -5,6 +5,7 @@ _autosave-*
 *.kicad_sch-bak
 *.000
 fp-info-cache
+fp-lib-table
 *.lck
 ~*.lck
 .history

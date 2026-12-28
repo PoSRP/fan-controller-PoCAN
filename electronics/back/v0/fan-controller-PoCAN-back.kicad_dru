@@ -1,0 +1,9 @@
+(version 1)
+
+(rule "MCU clearance"
+  (condition "A.intersectsCourtyard('U2') && B.intersectsCourtyard('U2') && A.Type != 'Zone' && B.Type != 'Zone'")
+  (constraint clearance (min 0.09mm)))
+
+(rule "MCU track width"
+  (condition "A.intersectsCourtyard('U2')")
+  (constraint track_width (min 0.09mm)))

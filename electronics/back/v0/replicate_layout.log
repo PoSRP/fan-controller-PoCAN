@@ -1,0 +1,30 @@
+12-26 16:55:07 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 473:Plugin executed on: 'linux'
+12-26 16:55:07 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 474:Plugin executed with python version: '3.14.10 (main, Oct 25 2026, 17:12:00) [GCC 16.2.0]'
+12-26 16:55:07 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 475:KiCad build version: 10.0.8
+12-26 16:55:07 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 476:Plugin version: 5.0.1
+12-26 16:55:07 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 477:Frame repr: <wx._core.Frame object at 0x76fded08aba0>
+12-26 16:55:07 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 501:Preparing replicator with C56 as a reference
+12-26 16:55:07 com_github_MitjaNemec_ReplicateLayout.replicate_layout 118:getting a list of all footprints on board
+12-26 16:55:07 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 549:source anchor footprint is 'C56'
+Located on: ['/CAN 2/']
+With filenames: ['can-1.kicad_sch']
+With sheet_id:['/CAN 2/']
+12-26 16:55:07 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 556:Corresponding footprints are 
+[('C5', ['/CAN 1/']), ('C56', ['/CAN 2/'])]
+12-26 16:55:07 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 568:Showing dialog
+12-26 16:55:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'/CAN 2/', file:'can-1.kicad_sch'
+12-26 16:55:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['C5', 'C56']
+12-26 16:55:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['C5', 'C56']
+12-26 16:55:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['/CAN 1/']]
+12-26 16:55:08 root 156:possible dst fp: ['C5', 'C56']
+12-26 16:55:08 root 160:src nets: ['GND', '/CAN 2/CANL', '/CAN 2/CANH', '/MCU/CAN2RXD', '/MCU/CAN2STB', '/MCU/CAN2TXD', 'Net-(R55-Pad1)', 'Net-(C54-Pad1)', '+3V3', '', '+5V', '/CAN 2/IC_CANL', '/CAN 2/IC_CANH', 'Net-(R54-Pad1)']
+12-26 16:55:08 root 161:norm nets: ['', '+3V3', '+5V', 'CAN2RXD', 'CAN2STB', 'CAN2TXD', 'CANH', 'CANL', 'GND', 'IC_CANH', 'IC_CANL', 'Net-(C54-Pad1)', 'Net-(R54-Pad1)', 'Net-(R55-Pad1)']
+12-26 16:55:08 root 169:dst fp: C5, sheet path: /CAN 1/, fp path: /CAN 1/
+12-26 16:55:08 root 169:dst fp: C56, sheet path: /CAN 1/, fp path: /CAN 2/
+12-26 16:55:08 root 193:list of found dst fps: ['C5']
+12-26 16:55:08 root 196:list of sheets for listbox: ['/CAN 1/ (C5)']
+12-26 16:55:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1579:Level selected: ['/CAN 2/']
+12-26 16:55:08 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+12-26 16:55:08 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 435:Using frame-relative dialog position
+12-26 16:55:08 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 580:Dialog position: wx.Point(1474, 133)
+12-26 16:55:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 361:User canceled the dialog
