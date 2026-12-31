@@ -32,4 +32,8 @@ the encoders and LEDs, everything else is on the back board.
 
 ## Mechanical
 
-**Not ready**
+The new Claude 5.6 3D builder is surprisingly good
+
+![Case, front](mechanical/v0/fan-controller-PoCAN-render-front.png)
+![Case, rear](mechanical/v0/fan-controller-PoCAN-render-rear.png)
+![Case, exploded](mechanical/v0/fan-controller-PoCAN-render-exploded.png)
