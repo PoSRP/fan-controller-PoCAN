@@ -1,0 +1,727 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3b83c18c-a3f0-4e8f-b96b-4b345e0071f1")
+	(paper "A4")
+	(title_block
+		(title "Fan Controller PoCAN - Front board")
+		(date "2026-12-31")
+		(rev "v0")
+		(company "SR")
+	)
+	(lib_symbols)
+	(bus_entry
+		(at 123.19 54.61)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0afc60fe-e927-402d-9ebd-48d3e7ef9a10")
+	)
+	(bus_entry
+		(at 123.19 82.55)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "400661f6-7d85-48f5-98ab-886fb89df98a")
+	)
+	(bus_entry
+		(at 123.19 107.95)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45e1881d-43df-428d-a3e5-63d3e6982ecd")
+	)
+	(bus_entry
+		(at 123.19 59.69)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "594236b9-d46c-40a7-be0d-384086364543")
+	)
+	(bus_entry
+		(at 123.19 135.89)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eea1c0f-54bf-4f40-a601-b45b9709de9c")
+	)
+	(bus_entry
+		(at 123.19 110.49)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c3af23a-2dca-4c4a-a0b4-1d5a505ad2a3")
+	)
+	(bus_entry
+		(at 123.19 105.41)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e9c4cb8-08eb-430b-8167-31126e95301e")
+	)
+	(bus_entry
+		(at 123.19 133.35)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88dccd0c-e56f-41ac-8228-89fccca9035c")
+	)
+	(bus_entry
+		(at 123.19 57.15)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b8c47fc-80ee-4c49-9158-c8ba191408ce")
+	)
+	(bus_entry
+		(at 123.19 85.09)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a01caf89-84cc-4f6d-84b3-54b625cb76e0")
+	)
+	(bus_entry
+		(at 123.19 130.81)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac16e6e0-64b4-4e5f-ab1c-3eb60fd3c833")
+	)
+	(bus_entry
+		(at 123.19 80.01)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b52510ca-f5bc-47c6-8677-bfd663f0d27e")
+	)
+	(wire
+		(pts
+			(xy 123.19 82.55) (xy 139.7 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01c163a5-7f87-4245-90c1-6c4f64b0c409")
+	)
+	(wire
+		(pts
+			(xy 123.19 133.35) (xy 139.7 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "177c4b31-355b-4ada-be53-ea76e0942d69")
+	)
+	(wire
+		(pts
+			(xy 123.19 107.95) (xy 139.7 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c7088f1-7095-4f62-a4fa-50449dc62e58")
+	)
+	(bus
+		(pts
+			(xy 120.65 102.87) (xy 120.65 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ccc8df2-ce0c-4ca8-bd5a-9712b5036262")
+	)
+	(wire
+		(pts
+			(xy 123.19 85.09) (xy 139.7 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33d2385f-3bb3-4d65-a576-f4262ba9395a")
+	)
+	(wire
+		(pts
+			(xy 123.19 54.61) (xy 139.7 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "478e8afe-0a73-4808-bf05-2dcc7b337971")
+	)
+	(wire
+		(pts
+			(xy 123.19 105.41) (xy 139.7 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "518142b2-885d-433b-8e24-15569f4a88eb")
+	)
+	(bus
+		(pts
+			(xy 107.95 52.07) (xy 120.65 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5610ff9f-5a42-4e2a-8ff1-c0b1e9165824")
+	)
+	(bus
+		(pts
+			(xy 120.65 133.35) (xy 120.65 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aea4c22-b76a-4e6a-abfb-2204504922e5")
+	)
+	(bus
+		(pts
+			(xy 120.65 52.07) (xy 120.65 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f2b57fd-86e7-4c20-bb6c-89f0b495d46d")
+	)
+	(wire
+		(pts
+			(xy 123.19 130.81) (xy 139.7 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9aca4b2d-9dd8-40d1-8290-b311a4e657b2")
+	)
+	(wire
+		(pts
+			(xy 123.19 135.89) (xy 139.7 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b21415b3-1fb4-42d6-b806-924646a2a67a")
+	)
+	(bus
+		(pts
+			(xy 120.65 77.47) (xy 120.65 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf16e602-19c4-47c6-aa4a-8c468f7d13f7")
+	)
+	(wire
+		(pts
+			(xy 123.19 59.69) (xy 139.7 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbe08586-67ba-4a3e-8cd2-4aa08c153df9")
+	)
+	(wire
+		(pts
+			(xy 123.19 80.01) (xy 139.7 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6bfc04a-bdfe-46f1-ad15-6daadbb7c5b6")
+	)
+	(wire
+		(pts
+			(xy 123.19 110.49) (xy 139.7 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecf4921d-0d7a-47b8-9211-08aad09ce309")
+	)
+	(wire
+		(pts
+			(xy 123.19 57.15) (xy 139.7 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbc9f32f-b7f2-4589-9f0d-4b211d210f0c")
+	)
+	(label "ENC2SW"
+		(at 123.19 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e5b76d5-5ba9-4d6c-8344-5cbdb48f67e4")
+	)
+	(label "ENC2A"
+		(at 123.19 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "324de142-957f-499a-8515-b3b4aa2421b7")
+	)
+	(label "ENC3A"
+		(at 123.19 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "34169048-77fa-4bac-9f44-14b2022c01f7")
+	)
+	(label "ENC3B"
+		(at 123.19 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "37d7a98d-ab46-449f-98c1-e6f5ae1fa2be")
+	)
+	(label "ENC1A"
+		(at 123.19 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4574791b-8bb9-47c2-af61-054dfa8c3034")
+	)
+	(label "ENC2B"
+		(at 123.19 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a119155-2607-4313-8099-51c55919af45")
+	)
+	(label "ENC1SW"
+		(at 123.19 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f8a7293-4bf0-4852-ba5b-085a2a958dfb")
+	)
+	(label "ENC4A"
+		(at 123.19 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b266593c-72cc-4bda-94c2-da2ec9f3bc50")
+	)
+	(label "ENC4B"
+		(at 123.19 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c6653410-1be1-4816-9768-850b8f3b1e74")
+	)
+	(label "ENC1B"
+		(at 123.19 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d29b13c6-182b-4350-8ddc-2135272d6a3f")
+	)
+	(label "ENC4SW"
+		(at 123.19 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8dd0382-a04b-4eaf-989a-756a56d16705")
+	)
+	(label "ENC3SW"
+		(at 123.19 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3ae5072-1afc-4cb6-8607-b31d448c1ca2")
+	)
+	(hierarchical_label "{ENCODERS}"
+		(shape output)
+		(at 107.95 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "77e97257-2ee5-40a3-8fa6-a747e4ca50eb")
+	)
+	(sheet
+		(at 139.7 50.8)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "035c3a4f-1817-4230-84fd-38565d0eade7")
+		(property "Sheetname" "Encoder 1"
+			(at 139.7 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "encoder-1.kicad_sch"
+			(at 139.7 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ENCA" output
+			(at 139.7 54.61 180)
+			(uuid "b23de052-e733-4103-9eeb-c22cccb07eff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENCB" output
+			(at 139.7 57.15 180)
+			(uuid "3ffece51-f77a-426a-8abe-d9be067ad3dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENCSW" output
+			(at 139.7 59.69 180)
+			(uuid "aa251eff-9aed-409e-bcd8-ac987f10d9a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "fan-controller-PoCAN-front"
+				(path "/8106aa8e-e901-47f9-b102-992990e7d46a/09a38640-787d-4f8c-b7c9-c6231997d209"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 76.2)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "28968a42-13dd-4720-bac5-abc2ff4fe95e")
+		(property "Sheetname" "Encoder 2"
+			(at 139.7 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "encoder-1.kicad_sch"
+			(at 139.7 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ENCA" output
+			(at 139.7 80.01 180)
+			(uuid "6a11a43c-8625-4d34-b59e-5506f0499695")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENCB" output
+			(at 139.7 82.55 180)
+			(uuid "641b8079-a8fc-4d7c-b7d9-eb59c5a18768")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENCSW" output
+			(at 139.7 85.09 180)
+			(uuid "0fe0fbb6-e4f7-41fa-beec-ab7fcd4405eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "fan-controller-PoCAN-front"
+				(path "/8106aa8e-e901-47f9-b102-992990e7d46a/09a38640-787d-4f8c-b7c9-c6231997d209"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 127)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "56b4d8fc-3954-499c-9f87-30d1aaa890d5")
+		(property "Sheetname" "Encoder 4"
+			(at 139.7 126.2884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "encoder-1.kicad_sch"
+			(at 139.7 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ENCA" output
+			(at 139.7 130.81 180)
+			(uuid "fbdbba4d-412c-40a8-95e5-3c296c62b8df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENCB" output
+			(at 139.7 133.35 180)
+			(uuid "efb3b2d4-b9da-4c4d-9901-8e89f2b2866f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENCSW" output
+			(at 139.7 135.89 180)
+			(uuid "5fdc20ea-5b76-4a6e-af33-3398bc7ed787")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "fan-controller-PoCAN-front"
+				(path "/8106aa8e-e901-47f9-b102-992990e7d46a/09a38640-787d-4f8c-b7c9-c6231997d209"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 101.6)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a7cfd289-f37d-4309-8770-231f60995812")
+		(property "Sheetname" "Encoder 3"
+			(at 139.7 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "encoder-1.kicad_sch"
+			(at 139.7 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ENCA" output
+			(at 139.7 105.41 180)
+			(uuid "207d624d-6794-4ea9-8637-19f5d0ddfd88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENCB" output
+			(at 139.7 107.95 180)
+			(uuid "40d4add9-3240-450c-984f-d09c02f1259d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENCSW" output
+			(at 139.7 110.49 180)
+			(uuid "2a2bc691-fb1d-4c5e-9782-96b9f5b9f877")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "fan-controller-PoCAN-front"
+				(path "/8106aa8e-e901-47f9-b102-992990e7d46a/09a38640-787d-4f8c-b7c9-c6231997d209"
+					(page "6")
+				)
+			)
+		)
+	)
+)

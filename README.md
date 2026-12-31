@@ -22,7 +22,8 @@ the encoders and LEDs, everything else is on the back board.
 
 ### Front board
 
-**Not ready**
+![Front board, top](electronics/front/v0/exports/render/fan-controller-PoCAN-front-top.png)
+![Front board, bottom](electronics/front/v0/exports/render/fan-controller-PoCAN-front-bottom.png)
 
 ### Back board
 
